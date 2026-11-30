@@ -2,7 +2,7 @@
 	<resultCode>0</resultCode> 
 	<resultMsg>Success</resultMsg>
 	<startNum>1</startNum>
-	<endNum>15</endNum>
+	<endNum>16</endNum>
 	<isEndOfList>true</isEndOfList>
 	<appInfo>
 		<productID>000009398938</productID>
@@ -49,6 +49,48 @@ We are trying to make a fresh experience for users.
 [Version Code]
 <SLIMINDICATOR:1003:12000>
 #2]]></description>
+		<fromPrepost>Y</fromPrepost>
+	</appInfo>
+	<appInfo>
+		<productID>000009412001</productID>
+		<productName><![CDATA[NavStar]]></productName>
+		<appId>com.samsung.systemui.navillera</appId>
+		<iconImgURL>https://img.samsungapps.com/productNew/000009412001/IconImage_20261125081606112_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<currencyUnit>€</currencyUnit>
+		<price>0.00</price>
+		<discountPrice>0.00</discountPrice>
+		<discountFlag>N</discountFlag>
+		<versionName><![CDATA[9.5.01.2]]></versionName>
+		<versionCode>950102000</versionCode> 
+		<realContentSize>5185926</realContentSize>
+		<restrictedAge>0</restrictedAge>
+		<sellerName><![CDATA[Good Lock Labs]]></sellerName>
+		<categoryName><![CDATA[Content Gifts]]></categoryName>
+		<averageRating><![CDATA[0]]></averageRating><description><![CDATA[Create your own navigation bar.
+
+[Description]
+- You can hide or show the navigation bar.
+- You can change the color of the navigation bar.
+- Add useful buttons to the navigation bar.
+- You can change the icon shape to any image you like.
+- If you are using gesture mode, you can adjust the hint background, handle length, and color.
+
+[Supported Models]
+- Application available on SAMSUNG devices with Android O OS 8.1 or higher.
+
+[Supported Languages]
+- Korean
+- English
+- Chinese Simplified
+- Japanese
+
+[Required Permissions]
+- Storage (Required)
+: Stores navigation bar images and user settings.
+
+[Version Code]
+<NAVSTAR:1001:13000>
+#7]]></description>
 		<fromPrepost>Y</fromPrepost>
 	</appInfo>
 	<appInfo>
