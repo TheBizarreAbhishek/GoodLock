@@ -2,7 +2,7 @@
 	<resultCode>0</resultCode> 
 	<resultMsg>Success</resultMsg>
 	<startNum>1</startNum>
-	<endNum>26</endNum>
+	<endNum>25</endNum>
 	<isEndOfList>true</isEndOfList>
 	<appInfo>
 		<productID>000008669114</productID>
@@ -803,91 +803,6 @@ English, Korean, Chinese Simplified, Japanese
 		<fromPrepost>Y</fromPrepost>
 	</appInfo>
 	<appInfo>
-		<productID>000006540978</productID>
-		<productName><![CDATA[Camera Assistant]]></productName>
-		<appId>com.samsung.android.app.cameraassistant</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000006540978/IconImage_20261008083354784_NEW_WAP_ICON_512_512.png</iconImgURL>
-		<currencyUnit>€</currencyUnit>
-		<price>0.00</price>
-		<discountPrice>0.00</discountPrice>
-		<discountFlag>N</discountFlag>
-		<versionName><![CDATA[1.1.03.1]]></versionName>
-		<versionCode>110301000</versionCode> 
-		<realContentSize>8786174</realContentSize>
-		<restrictedAge>0</restrictedAge>
-		<sellerName><![CDATA[Good Lock Labs]]></sellerName>
-		<categoryName><![CDATA[Good Lock]]></categoryName>
-		<averageRating><![CDATA[8]]></averageRating><description><![CDATA[Customize your camera settings to suit your preferences.
-
-The following features are available:
-(Some features may not be available on all models.)
-
-Lens and zoom
-- Zoom shortcuts
-- Auto lens switching
-Focus
-- Touch AF/AE in Pro video mode
-- Focus peaking in pro modes
-- Auto focus speed and sensitivity
-- Prioritize focus over speed
-
-Shutter
-- Swipe Shutter button to edge to
-- Timer multi-photo options
-- Quick tap shutter
-- Video recording in Photo mode
-
-Photos
-- 24 MP resolution
-- Auto HDR
-- Photo softening
-- Distortion correction
-- Advanced Photo mode controls
-- Advanced resolution options
-  · Adaptive pixel
-  · Upscale digital zoom
-- Mirror view
-
-Video
-- HDR10+
-- Video softening
-- Dim screen while recording
-- 8K recording when mirroring
-- Optical image stabilization (OIS)
-
-Presets
-- Presets in Pro mode
-
-Capture for Galaxy XR
-- 3D capture
-
-Additional modes
-- Night
-- Single take
-- Dual rec
-
-Camera preview
-- Camera timeout
-- Clean preview on HDMI displays
-- Customize indicators
-
-External accessories
-- DOF adapter correction
-- Anamorphic lens correction
-- TILTA wireless lens controller
-- Audio monitoring
-
-[Language]
-- English
-- Korean
-- Chinese Simplified
-- French
-...
-
-#GoodLockFriends #10]]></description>
-		<fromPrepost></fromPrepost>
-	</appInfo>
-	<appInfo>
 		<productID>000005293390</productID>
 		<productName><![CDATA[Keys Cafe]]></productName>
 		<appId>com.samsung.android.keyscafe</appId>
@@ -1085,7 +1000,7 @@ Set double tap to shortcut by pressing S Pen
 		<productID>000003206291</productID>
 		<productName><![CDATA[Sound Assistant]]></productName>
 		<appId>com.samsung.android.soundassistant</appId>
-		<iconImgURL>https://img.samsungapps.com/productNew/000003206291/IconImage_20261202070314490_NEW_WAP_ICON_512_512.png</iconImgURL>
+		<iconImgURL>https://img.samsungapps.com/productNew/000003206291/IconImage_20261203113409439_NEW_WAP_ICON_512_512.png</iconImgURL>
 		<currencyUnit>€</currencyUnit>
 		<price>0.00</price>
 		<discountPrice>0.00</discountPrice>
